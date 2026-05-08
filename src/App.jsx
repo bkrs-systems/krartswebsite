@@ -222,12 +222,12 @@ function App() {
               <strong>KR Arts LLC</strong>
 
               <span>Email</span>
-              <a href="mailto:contact@krartsllc.com">contact@krartsllc.com</a>
+              <a href="mailto:vish@krartsllc.com">vish@krartsllc.com</a>
 
               <span>Focus</span>
               <strong>Arts Presentation | Cultural Events | Production Coordination</strong>
 
-              <a className="mail-button" href="mailto:contact@krartsllc.com">
+              <a className="mail-button" href="mailto:vish@krartsllc.com">
                 Email KR Arts
               </a>
             </address>
