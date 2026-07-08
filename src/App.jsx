@@ -4,6 +4,7 @@ import pastWorkCollage from './assets/past-work/collage.jpg'
 const sections = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
+  { label: 'Gurukulam', href: '#gurukulam' },
   { label: 'Past Work', href: '#past-work' },
   { label: 'Featured', href: '#featured' },
   { label: 'Contact', href: '#contact' },
@@ -22,18 +23,24 @@ const services = [
     title: 'Cultural Programming',
     text: 'Programs that honor tradition while embracing fresh presentation formats for contemporary audiences.',
   },
+  {
+    title: 'Gurukulam Online Learning',
+    text: 'An online platform for teaching Indian classical music with structured access to teachers, students, and learning continuity.',
+  },
 ]
 
 const highlights = [
   'Artist-focused planning',
   'Refined stage and audience experience',
   'Professional production coordination',
+  'Online Indian classical music learning',
   'Built for premium cultural presentations',
 ]
 
 const focusItems = [
   'Premium positioning for live arts events',
   'Flexible structure for artist and venue partnerships',
+  'Digital learning pathways through Gurukulam',
   'Strong fit for future touring and special presentations',
 ]
 
@@ -155,6 +162,25 @@ function App() {
                 <p>{service.text}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section className="split-section gurukulam-band" id="gurukulam">
+          <div>
+            <p className="section-kicker">Gurukulam</p>
+            <h2>An online platform for learning Indian classical music.</h2>
+          </div>
+          <div className="body-copy">
+            <p>
+              Gurukulam extends the KR Arts mission beyond the concert hall, creating a dedicated
+              digital space for students to learn Indian classical music with structure, access, and
+              continuity.
+            </p>
+            <p>
+              The platform is designed to support teacher-led learning, student engagement, and
+              long-term musical growth while keeping the depth of the traditional guru-shishya
+              relationship at the center.
+            </p>
           </div>
         </section>
 

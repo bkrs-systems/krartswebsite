@@ -240,7 +240,8 @@ h3 {
 }
 
 .muted-band,
-.focus-band {
+.focus-band,
+.gurukulam-band {
   border-bottom: 1px solid rgba(246, 241, 232, 0.12);
   border-top: 1px solid rgba(246, 241, 232, 0.12);
 }
@@ -251,6 +252,12 @@ h3 {
 
 .focus-band {
   background: #151515;
+}
+
+.gurukulam-band {
+  background:
+    linear-gradient(135deg, rgba(228, 199, 106, 0.1), transparent 42%),
+    #151515;
 }
 
 .split-section {
@@ -302,7 +309,7 @@ h3 {
 .service-grid {
   display: grid;
   gap: 20px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   margin-top: 44px;
 }
 
@@ -338,7 +345,7 @@ h3 {
 .past-work-list {
   display: grid;
   gap: 14px;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   margin-top: 44px;
 }
 
@@ -460,7 +467,7 @@ h3 {
   }
 
   .service-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .past-work-list {
@@ -497,6 +504,10 @@ h3 {
   }
 
   .past-work-list {
+    grid-template-columns: 1fr;
+  }
+
+  .service-grid {
     grid-template-columns: 1fr;
   }
 
